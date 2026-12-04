@@ -67,7 +67,7 @@
     <li>victim->una mujer</li>
     <li>victim->un hombre</li>
     <li>victim->[PersonIndef]</li>
-    <li>victim(generateThreats==true,threatType==Raids)->tiene una amistad con [el_la] [enemyFaction_leaderTitle] de la facción [enemyFaction_name]</li>
+    <li>victim(generateThreats==true,threatType==Raids)->un amigo {replace: de [el_la] ; "de el "-"del "}[enemyFaction_leaderTitle] de la facción [enemyFaction_name]</li>
     <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction!=Mechanoid)->\n\nDesafortunadamente, un grupo de [lodgersLabelPlural] estuvo recientemente involucrado en la muerte de [victim]. Ahora estos animales están siendo cazados por los [enemyFaction_pawnsPlural] de la facción [enemyFaction_name] para realizar un ritual de venganza sobre ellos. Si aceptas quedarte con el grupo de [lodgersLabelPlural], [enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==Raids,enemyFaction==Mechanoid)->\n\n[threatsInfoMechRaidsMultiAnimal] [enemyGroupsParagraph]</li>
     <li>threatsInfo2(generateThreats==true,threatType==MechClusters)->\n\n[threatsInfoMechClustersMultiAnimal] [enemyGroupsParagraph]</li>
@@ -123,7 +123,7 @@
     <li>questName(lodgersCount==1)->[animalAdj1] [lodgersPawnKind_indefinite]</li>
     <li>questName(lodgersCount==1)->[lodgersPawnKind_definite] [animalAdj2]</li>
     <li>questName(lodgersCount==1)->cuidando a [lodgers0_nameDef]</li>
-    <li>questName(lodgersCount==1)->[lodgers0_nameDef] una pobre y linda mascota</li>
+    <li>questName(lodgersCount==1)->[lodgers0_nameDef], una pobre y linda mascota</li>
     <li>questName(lodgersCount>=2)->Una manada de [lodgersLabelPlural] [animalAdjPl]</li>
     <li>questName(lodgersCount>=2)->[animalAdj1] una manada de [lodgersLabelPlural]</li>
     <li>questName(lodgersCount>=2)->Un grupo de [lodgersLabelPlural] [animalAdj2]</li>

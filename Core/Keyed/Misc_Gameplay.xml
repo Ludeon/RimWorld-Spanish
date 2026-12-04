@@ -9,7 +9,7 @@
   <!-- EN: Contents -->
   <Contents>Contenidos</Contents>
   <!-- EN: Contained resources -->
-  <ContainedResources>Recursos necesarios</ContainedResources>
+  <ContainedResources>Recursos contenidos</ContainedResources>
   <!-- EN: For prisoner use -->
   <ForPrisonerUse>Para uso de prisioneros</ForPrisonerUse>
   <!-- EN: In prison cell: For prisoner use -->
@@ -111,7 +111,7 @@
   <!-- EN: Execute guilty colonist\n\nIf you toggle this on, a warden will proceed to execute this person. -->
   <ExecuteColonist>Ejecutar al colono culpable\n\nSi activas esta opción, un guardián procederá a ejecutar a esta persona.</ExecuteColonist>
   <!-- EN: {0_labelShort} is now marked for execution. The next available warden will go execute {0_objective}. -->
-  <MessageColonistMarkedForExecution>{0_labelShort} está marcad{0_gender ? o : a} para ser ejecutado. El siguiente guardián disponible irá a ejecutar{0_objective}.</MessageColonistMarkedForExecution>
+  <MessageColonistMarkedForExecution>{0_labelShort} está marcad{0_gender ? o : a} para ser ejecutad{0_gender ? o : a}. El siguiente guardián disponible irá a ejecutar{0_objective}.</MessageColonistMarkedForExecution>
   <!-- EN: {0} of {1} -->
   <TitleOfFaction>{0} de {1}</TitleOfFaction>
   <!-- EN: This action will make {PAWN_nameDef} lose {PAWN_possessive} {TITLE} title. You will receive no compensation for renouncing the title.\n\nThis will have the following effects:\n\n{EFFECTS} -->
@@ -199,7 +199,7 @@
   <!-- EN: Est. time to destination: {0} days -->
   <CaravanEstimatedTimeToDestination>Tiempo de llegada estimado: {0} días</CaravanEstimatedTimeToDestination>
   <!-- EN: Route travel time: {0} days -->
-  <CaravanEstimatedDaysToDestination>Días estimados hasta la llegada: {0} días</CaravanEstimatedDaysToDestination>
+  <CaravanEstimatedDaysToDestination>Tiempo de viaje de la ruta: {0} días</CaravanEstimatedDaysToDestination>
   <!-- EN: Immobilized: Too much weight. -->
   <CaravanImmobilizedByMass>Inmovilizada: demasiado peso.</CaravanImmobilizedByMass>
   <!-- EN: Out of food. -->
@@ -437,7 +437,7 @@
   <!-- EN: Current project -->
   <CurrentProject>Proyecto actual</CurrentProject>
   <!-- EN: Research progress -->
-  <ResearchProgress>Investigación actual</ResearchProgress>
+  <ResearchProgress>Progreso de investigación</ResearchProgress>
   <!-- EN: already has {0} -->
   <AlreadyHasHediff>ya tiene {0}</AlreadyHasHediff>
   <!-- EN: turret -->
@@ -688,7 +688,7 @@
   <!-- EN: Recruit failed!\n{0} chance -->
   <TextMote_RecruitFail>¡Reclutamiento fallido!\n{0} de probabilidad</TextMote_RecruitFail>
   <!-- EN: Resistance\n{0} to {1} -->
-  <TextMote_ResistanceReduced>Resistencia\n{0} de {1}</TextMote_ResistanceReduced>
+  <TextMote_ResistanceReduced>Resistencia\n{0} a {1}</TextMote_ResistanceReduced>
   <!-- EN: Tame failed\n{0} chance -->
   <TextMote_TameFail>Domesticación fallida\n{0} de probabilidad</TextMote_TameFail>
   <!-- EN: Tamed! -->
@@ -803,7 +803,7 @@
   <!-- EN: Biome -->
   <Biome_Label>Bioma</Biome_Label>
   <!-- EN: Hilliness -->
-  <Hilliness_Label>Colina</Hilliness_Label>
+  <Hilliness_Label>Relieve</Hilliness_Label>
   <!-- EN: Road -->
   <Road_Label>Camino</Road_Label>
   <!-- EN: River -->
@@ -1891,7 +1891,7 @@
   <!-- EN: {PAWN_labelShort}'s expectations -->
   <RitualPredictedOutcomeDescPawnExpectations>Expectativas de {PAWN_labelShort}</RitualPredictedOutcomeDescPawnExpectations>
   <!-- EN: Loved one present -->
-  <RitualOutcomeLovedOnePresentLabel>Ser amado presente</RitualOutcomeLovedOnePresentLabel>
+  <RitualOutcomeLovedOnePresentLabel>Ser querido presente</RitualOutcomeLovedOnePresentLabel>
   <!-- EN: Any person that {PAWN_labelShort} considers their friend or more. -->
   <RitualOutcomeLovedOnePresentTip>Cualquier persona que {PAWN_labelShort} considere su amigo o más.</RitualOutcomeLovedOnePresentTip>
 
@@ -2011,7 +2011,7 @@
   <!-- EN: Was driven into a mental break after reading {0}. -->
   <BookMentalBreakMessage>Ha sufrido un colapso mental tras leer {0}.</BookMentalBreakMessage>
   <!-- EN: {0} done (complete in {1} hours) -->
-  <BookReadProgress>"{0}" completado (terminado en {1} horas)</BookReadProgress>
+  <BookReadProgress>{0} completado (terminado en {1} horas)</BookReadProgress>
   
   <!-- EN: learning speed -->
   <BookLearningModifier>velocidad de aprendizaje</BookLearningModifier>

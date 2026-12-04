@@ -61,7 +61,7 @@
     <li>image->[HUMAN_nameFull] forma un vínculo profundo con [ANIMAL_nameFull] [circumstance_group]</li>
     <li>image->[HUMAN_nameFull] se da cuenta de su amor por [ANIMAL_nameFull] [circumstance_group]</li>
     <li>circumstance_phrase->mientras otros animales observan</li>
-    <li>circumstance_phrase->mientras [HUMAN_pronoun] mira a [ANIMAL_nameDef] a los ojos</li>
+    <li>circumstance_phrase->mientras [HUMAN_pronoun] mira {replace: a [ANIMAL_nameDef]; "a el "-"al "} a los ojos</li>
     <li>circumstance_phrase->con cara de satisfacción</li>
     <li>desc_sentence->[ANIMAL_nameDef] se restriega contra [HUMAN_nameDef].</li>
     <li>desc_sentence->[ANIMAL_nameDef] parece borracho de amor.</li>

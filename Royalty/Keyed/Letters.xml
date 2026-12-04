@@ -109,16 +109,16 @@
   <LetterLabelRandomDecree>{0_nameIndef} emite un decreto</LetterLabelRandomDecree>
   <!-- EN: {0_nameIndef}, in an attempt to release {0_possessive} stress, has issued a wild royal decree and is now demanding that it be carried out.
     \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
-  <LetterDecreeMentalBreak>Al intentar {0_nameIndef} aliviar su estrés, emitió un decreto real despótico e injusto y exige su cumplimiento.\nSi no se cumple a tiempo, {0_nameIndef} se sentirá muy infeliz.</LetterDecreeMentalBreak>
+  <LetterDecreeMentalBreak>Al intentar {0_nameIndef} aliviar su estrés, emitió un decreto real despótico e injusto y exige su cumplimiento.\n\nSi no se cumple a tiempo, {0_nameIndef} se sentirá muy infeliz.</LetterDecreeMentalBreak>
   <!-- EN: {0_nameIndef}, in order to affirm {0_possessive} title of {0_bestRoyalTitleIndef}, has issued a decree and is now demanding that it be carried out.
     \nIf it isn't carried out in good time, {0_nameIndef} will become very unhappy. -->
-  <LetterRandomDecree>{0_nameIndef}, tratando de afianzar su título de {0_bestRoyalTitleIndef}, ha emitido un decreto y exige su cumplimiento.\nSi no se cumple a tiempo, {0_nameIndef} se sentirá muy infeliz.</LetterRandomDecree>
+  <LetterRandomDecree>{0_nameIndef}, tratando de afianzar su título de {0_bestRoyalTitleIndef}, ha emitido un decreto y exige su cumplimiento.\n\nSi no se cumple a tiempo, {0_nameIndef} se sentirá muy infeliz.</LetterRandomDecree>
   <!-- EN: The decree is titled "{0}". -->
   <LetterDecree_Quest>El decreto se titula "{0}".</LetterDecree_Quest>
   
   <!-- Lent colonist died -->
   <!-- EN: {PAWN_nameDef} was lent to {FACTION}. They will return the body of {PAWN_nameDef} shortly. -->
-  <LentColonistDied>{PAWN_nameDef} vivía temporalmente con {FACTION}. Ellos devolverán el cuerpo de {PAWN_nameDef} dentro de poco.</LentColonistDied>  
+  <LentColonistDied>{PAWN_nameDef} fue cedid{PAWN_gender ? o : a} temporalmente a {FACTION}. Ellos devolverán el cuerpo de {PAWN_nameDef} dentro de poco.</LentColonistDied>  
 
   <!-- Psylink -->
   <!-- EN: Psylink gained -->
@@ -140,7 +140,7 @@
   <LetterTextBestowingCeremonyExpired>{TARGET_definite} no se presentó a la ceremonia de ascensión. La ceremonia ha sido cancelada.</LetterTextBestowingCeremonyExpired>
 
   <!-- EN: {TARGET_definite}'s title changed -->
-  <LetterLabelBestowingCeremonyTitleUpdated>cambio de título de {TARGET_definite}</LetterLabelBestowingCeremonyTitleUpdated>
+  <LetterLabelBestowingCeremonyTitleUpdated>Cambio de título de {TARGET_definite}</LetterLabelBestowingCeremonyTitleUpdated>
   <!-- EN: {TARGET_definite} has gained new title since the bestowing ceremony was scheduled. In order for bestowing to match the new title, another ceremony will be scheduled soon.\n\nThe new bestowing ceremony will include the psylink rewards for all titles which were not yet awarded. -->
   <LetterTextBestowingCeremonyTitleUpdated>{TARGET_definite} ha obtenido un nuevo título desde que se programó la ceremonia de ascensión. Para que la ascensión coincida con el nuevo título, se programará pronto otra ceremonia.\n\nLa nueva ceremonia de ascensión incluirá psienlaces como recompensa para todos los títulos que aún no se han concedido.</LetterTextBestowingCeremonyTitleUpdated>
   

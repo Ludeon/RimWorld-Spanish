@@ -34,7 +34,7 @@
     <li>circumstance_phrase->mientras consultaba un antiguo tomo</li>
     <li>desc_sentence->Al fondo se ve el trabajo constante de los recolectores de bioferrita.</li>
     <li>desc_sentence->La profunda fascinación del colono por [ENTITY_nameDef] es evidente.</li>
-    <li>desc_sentence->[STUDIER_nameDef] está completamente absorto en su estudio acerca de [ENTITY_nameDef], esforzándose por desvelar sus secretos.</li>
+    <li>desc_sentence->[STUDIER_nameDef] está completamente {STUDIER_gender ? absorto : absorta} en su estudio acerca {replace: de [ENTITY_nameDef]; "de el "-"del "}, esforzándose por desvelar sus secretos.</li>
     <li>desc_sentence->[ENTITY_nameDef] apenas se mantiene en su sitio gracias a la incesante labor de los electroinhibidores.</li>
     <li>desc_sentence->[ENTITY_nameDef] no parece reaccionar a los esfuerzos de [STUDIER_nameDef].</li>
   </StudiedEntity.rulePack.rulesStrings>

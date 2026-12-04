@@ -109,10 +109,10 @@
     <li>threatDescriptionParagraph(threatType==Raids,threatCount==1,threatSize>1)->habrá (*Threat)una incursión(/Threat) de fuerza [threatSize]x y aproximadamente de este tamaño:\n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize==1)->habrá (*Threat)[threatCount] incursiones(/Threat) de aproximadamente este tamaño:\n\n[threatExample]</li>
     <li>threatDescriptionParagraph(threatType==Raids,threatCount>1,threatSize>1)->habrá (*Threat)[threatCount] incursiones(/Threat) de fuerza [threatSize]x y aproximadamente de este tamaño:\n\n[threatExample]</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)un grupo de mecas(/Threat) se desplegará en las cercanías.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)dos grupos de mecas(/Threat) se desplegarán en las cercanías.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)un grupo de mecas(/Threat) de [threatSize]x de tamaño se desplegará en las cercanías.</li>
-    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)dos grupos de mecas(/Threat) de [threatSize]x de tamaño se desplegarán en las cercanías.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize==1)->(*Threat)un mecaconglomerado(/Threat) se desplegará en las cercanías.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize==1)->(*Threat)dos mecaconglomerados(/Threat) se desplegarán en las cercanías.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==1,threatSize>1)->(*Threat)un mecaconglomerado(/Threat) de [threatSize]x de tamaño se desplegará en las cercanías.</li>
+    <li>threatDescriptionParagraph(threatType==MechClusters,threatCount==2,threatSize>1)->(*Threat)dos mecaconglomerados(/Threat) de [threatSize]x de tamaño se desplegarán en las cercanías.</li>
     <li>threatsInfoMechClustersSingleHuman->[lodgers0_nameDef] recientemente [mechViolation], y es objetivo de un enjambre mecanoide en órbita.</li>
     <li>threatsInfoMechClustersMultiPrisoners->Los prisioneros recientemente [mechViolationMultiHuman], y son objetivo de un enjambre mecanoide en órbita.</li>
     <li>threatsInfoMechRaidsSingleHuman->[lodgers0_nameDef] recientemente [mechViolation], y es objetivo de una colmena mecanoide.</li>

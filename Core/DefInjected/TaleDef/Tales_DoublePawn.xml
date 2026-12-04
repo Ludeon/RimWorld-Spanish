@@ -76,11 +76,11 @@
     <li>desc_sentence->[PATIENT_nameDef] is shaking and writhing.</li>
   -->
   <DidSurgery.rulePack.rulesStrings>
-    <li>tale_noun->[SURGEON_nameDef] operó a [PATIENT_nameDef]</li>
-    <li>tale_noun->[SURGEON_nameDef] realizó una operación médica a [PATIENT_nameDef]</li>
-    <li>tale_noun->operación de [PATIENT_nameDef]</li>
+    <li>tale_noun->[SURGEON_nameDef] operó {replace: a [PATIENT_nameDef]; "a el "-"al "}</li>
+    <li>tale_noun->[SURGEON_nameDef] realizó una operación médica {replace: a [PATIENT_nameDef]; "a el "-"al "}</li>
+    <li>tale_noun->operación {replace: de [PATIENT_nameDef]; "de el "-"del "}</li>
     <li>image->[SURGEON_nameFull] poniendo a [PATIENT_nameFull] a dormir con anestesia [circumstance_group]</li>
-    <li>image->[SURGEON_nameFull] con los dedos dentro de [PATIENT_nameDef] en medio de una operación [circumstance_group]</li>
+    <li>image->[SURGEON_nameFull] con los dedos dentro {replace: de [PATIENT_nameDef]; "de el "-"del "} en medio de una operación [circumstance_group]</li>
     <li>image->[SURGEON_nameFull] abriendo a [PATIENT_nameFull] con un bisturí [circumstance_group]</li>
     <li>circumstance_phrase->mientras [PATIENT_nameFull] tiembla de miedo</li>
     <li>circumstance_phrase->mientras la sangre encharca los pies de [SURGEON_nameDef]</li>
@@ -167,10 +167,10 @@
     <li>desc_sentence->[PREY_nameDef] is looking around as though [PREY_pronoun] senses that something is wrong.</li>
   -->
   <Hunted.rulePack.rulesStrings>
-    <li>tale_noun->[HUNTER_nameDef] cazó a [PREY_nameDef]</li>
-    <li>tale_noun->[HUNTER_nameDef] logró cazar a [PREY_nameDef]</li>
-    <li>tale_noun->[HUNTER_nameDef] dio caza a [PREY_nameDef]</li>
-    <li>tale_noun->la caza de [PREY_nameDef] por [HUNTER_nameDef]</li>
+    <li>tale_noun->[HUNTER_nameDef] cazó {replace: a [PREY_nameDef]; "a el "-"al "}</li>
+    <li>tale_noun->[HUNTER_nameDef] logró cazar {replace: a [PREY_nameDef]; "a el "-"al "}</li>
+    <li>tale_noun->[HUNTER_nameDef] dio caza {replace: a [PREY_nameDef]; "a el "-"al "}</li>
+    <li>tale_noun->la caza {replace: de [PREY_nameDef]; "de el "-"del "} por [HUNTER_nameDef]</li>
     <li>image->[HUNTER_nameFull] cazando a [PREY_nameFull] [circumstance_group]</li>
     <li>image->[HUNTER_nameFull] persiguiendo a [PREY_nameFull] [circumstance_group]</li>
     <li>image->[HUNTER_nameFull] siguiendo el rastro de [PREY_nameFull] [circumstance_group]</li>
@@ -495,7 +495,7 @@
     <li>desc_sentence->[TRAINER_nameDef] is morphing into [ANIMAL_definite].</li>
   -->
   <TrainedAnimal.rulePack.rulesStrings>
-    <li>tale_noun->[TRAINER_nameDef] entrenó a [ANIMAL_nameDef]</li>
+    <li>tale_noun->[TRAINER_nameDef] entrenó {replace: a [ANIMAL_nameDef]; "a el "-"al "}</li>
     <li>tale_noun->[ANIMAL_nameDef] recibió entrenamiento</li>
     <li>tale_noun->[ANIMAL_nameDef] recibió entrenamiento de [TRAINER_nameDef]</li>
     <li>image->[TRAINER_nameFull] {replace: [train_syn] a [ANIMAL_nameFull] en [TRAINABLE_label]; "a el "-"al "} [circumstance_group]</li>
