@@ -9,7 +9,7 @@
   <!-- EN: Contents -->
   <Contents>Contenidos</Contents>
   <!-- EN: Contained resources -->
-  <ContainedResources>Recursos necesarios</ContainedResources>
+  <ContainedResources>Recursos contenidos</ContainedResources>
   <!-- EN: For prisoner use -->
   <ForPrisonerUse>Para uso de prisioneros</ForPrisonerUse>
   <!-- EN: In prison cell: For prisoner use -->
@@ -105,13 +105,13 @@
   <!-- EN: Rename colonist -->
   <RenameColonist>Renombrar colono</RenameColonist>
   <!-- EN: Renounce title -->
-  <RenounceTitle>Renunciar a título</RenounceTitle>
+  <RenounceTitle>Renunciar al título</RenounceTitle>
   <!-- EN: Execute -->
   <Execute>Ejecutar</Execute>
   <!-- EN: Execute guilty colonist\n\nIf you toggle this on, a warden will proceed to execute this person. -->
   <ExecuteColonist>Ejecutar al colono culpable\n\nSi activas esta opción, un guardián procederá a ejecutar a esta persona.</ExecuteColonist>
   <!-- EN: {0_labelShort} is now marked for execution. The next available warden will go execute {0_objective}. -->
-  <MessageColonistMarkedForExecution>{0_labelShort} está marcad{0_gender ? o : a} para ser ejecutado. El siguiente guardián disponible irá a ejecutar{0_objective}.</MessageColonistMarkedForExecution>
+  <MessageColonistMarkedForExecution>{0_labelShort} está marcad{0_gender ? o : a} para ser ejecutad{0_gender ? o : a}. El siguiente guardián disponible irá a ejecutar{0_objective}.</MessageColonistMarkedForExecution>
   <!-- EN: {0} of {1} -->
   <TitleOfFaction>{0} de {1}</TitleOfFaction>
   <!-- EN: This action will make {PAWN_nameDef} lose {PAWN_possessive} {TITLE} title. You will receive no compensation for renouncing the title.\n\nThis will have the following effects:\n\n{EFFECTS} -->
@@ -133,7 +133,7 @@
   <!-- EN: Power -->
   <PowerSwitch_Power>Energía</PowerSwitch_Power>
   <!-- EN: Recreation type tolerances -->
-  <JoyTolerances>Tolerancias de tipo recreativa</JoyTolerances>
+  <JoyTolerances>Tolerancias de tipo recreativo</JoyTolerances>
   <!-- EN: Milk fullness -->
   <MilkFullness>Producción de leche</MilkFullness>
   <!-- EN: Wool growth -->
@@ -199,7 +199,7 @@
   <!-- EN: Est. time to destination: {0} days -->
   <CaravanEstimatedTimeToDestination>Tiempo de llegada estimado: {0} días</CaravanEstimatedTimeToDestination>
   <!-- EN: Route travel time: {0} days -->
-  <CaravanEstimatedDaysToDestination>Días estimados hasta la llegada: {0} días</CaravanEstimatedDaysToDestination>
+  <CaravanEstimatedDaysToDestination>Tiempo de viaje de la ruta: {0} días</CaravanEstimatedDaysToDestination>
   <!-- EN: Immobilized: Too much weight. -->
   <CaravanImmobilizedByMass>Inmovilizada: demasiado peso.</CaravanImmobilizedByMass>
   <!-- EN: Out of food. -->
@@ -245,17 +245,17 @@
   <!-- EN: Ideal fermenting temperature -->
   <IdealFermentingTemperature>Temperatura de fermentación ideal</IdealFermentingTemperature>
   <!-- EN: {0} effect multiplier: {1} -->
-  <DrugEffectMultiplier>efecto de multiplicador de {0}: {1}</DrugEffectMultiplier>
+  <DrugEffectMultiplier>Multiplicador de efecto de {0}: {1}</DrugEffectMultiplier>
   <!-- EN: Visiting {0}. -->
   <CaravanVisiting>Visitando {0}.</CaravanVisiting>
   <!-- EN: Entering {0}. -->
-  <CaravanEntering>Entrando {0}.</CaravanEntering>
+  <CaravanEntering>Entrando en {0}.</CaravanEntering>
   <!-- EN: Attacking {0}. -->
   <CaravanAttacking>Atacando {0}.</CaravanAttacking>
   <!-- EN: Offering gifts to {0}. -->
   <CaravanOfferingGifts>Ofreciendo regalos a {0}.</CaravanOfferingGifts>
   <!-- EN: Trading with {0}. -->
-  <CaravanTrading>Comercio con {0}.</CaravanTrading>
+  <CaravanTrading>Comerciando con {0}.</CaravanTrading>
   <!-- EN: Tainted from being worn by a corpse. -->
   <WasWornByCorpse>Mancillado por ser llevado por un cadáver.</WasWornByCorpse>
   <!-- EN: T -->
@@ -355,7 +355,7 @@
   <!-- EN: missing {0} -->
   <MissingPartWithLabel>falta {0}</MissingPartWithLabel>
   <!-- EN: {0}x any of -->
-  <NumAnyOf>{0}x de</NumAnyOf>
+  <NumAnyOf>{0}x cualquiera de</NumAnyOf>
   <!-- EN: {0} of {1} -->
   <Relationship>{0} de {1}</Relationship>
   <!-- EN: Prisoner -->
@@ -437,7 +437,7 @@
   <!-- EN: Current project -->
   <CurrentProject>Proyecto actual</CurrentProject>
   <!-- EN: Research progress -->
-  <ResearchProgress>Investigación actual</ResearchProgress>
+  <ResearchProgress>Progreso de investigación</ResearchProgress>
   <!-- EN: already has {0} -->
   <AlreadyHasHediff>ya tiene {0}</AlreadyHasHediff>
   <!-- EN: turret -->
@@ -688,7 +688,7 @@
   <!-- EN: Recruit failed!\n{0} chance -->
   <TextMote_RecruitFail>¡Reclutamiento fallido!\n{0} de probabilidad</TextMote_RecruitFail>
   <!-- EN: Resistance\n{0} to {1} -->
-  <TextMote_ResistanceReduced>Resistencia\n{0} de {1}</TextMote_ResistanceReduced>
+  <TextMote_ResistanceReduced>Resistencia\n{0} a {1}</TextMote_ResistanceReduced>
   <!-- EN: Tame failed\n{0} chance -->
   <TextMote_TameFail>Domesticación fallida\n{0} de probabilidad</TextMote_TameFail>
   <!-- EN: Tamed! -->
@@ -803,7 +803,7 @@
   <!-- EN: Biome -->
   <Biome_Label>Bioma</Biome_Label>
   <!-- EN: Hilliness -->
-  <Hilliness_Label>Colina</Hilliness_Label>
+  <Hilliness_Label>Relieve</Hilliness_Label>
   <!-- EN: Road -->
   <Road_Label>Camino</Road_Label>
   <!-- EN: River -->
@@ -923,7 +923,7 @@
   <!-- EN: using {0}. -->
   <UsingVerbNoTarget>usando {0}.</UsingVerbNoTarget>
   <!-- EN: area -->
-  <AreaLower>área</AreaLower>
+  <AreaLower>el área</AreaLower>
   <!-- EN: cowering. -->
   <ReportCowering>acobardándose.</ReportCowering>
   <!-- EN: standing. -->
@@ -969,7 +969,7 @@
   <!-- EN: Darkness -->
   <Darkness>Oscuridad</Darkness>
   <!-- EN: Target lying down -->
-  <TargetProne>Objetivo a cubierto</TargetProne>
+  <TargetProne>Objetivo tumbado</TargetProne>
   <!-- EN: Target size -->
   <TargetSize>Tamaño del objetivo</TargetSize>
   <!-- EN: Weather -->
@@ -1031,7 +1031,7 @@
   <!-- EN: The faction {PAWN_labelShort} currently belongs to. -->
   <FactionDesc>La facción a la que {PAWN_labelShort} pertenece actualmente.</FactionDesc>
   <!-- EN: The faction {PAWN_labelShort} originally belongs to. -->
-  <ExtraFactionDesc>La facción a la que {PAWN_labelShort} pertenecía originalmente. {PAWN_pronoun} se volverá a unir a su facción original cuando se marche de la actual.</ExtraFactionDesc>
+  <ExtraFactionDesc>La facción a la que {PAWN_labelShort} pertenecía originalmente.</ExtraFactionDesc>
   <!-- EN: Equipped -->
   <Equipped>Equipamiento</Equipped>
   <!-- EN: nothing -->
@@ -1185,7 +1185,7 @@
   <!-- EN: Year-round -->
   <GrowYearRound>Todo el año</GrowYearRound>
   <!-- EN: Growing season here now. -->
-  <GrowSeasonHereNow>Temporada de cultivo: Ahora.</GrowSeasonHereNow>
+  <GrowSeasonHereNow>Temporada de cultivo: ahora.</GrowSeasonHereNow>
   <!-- EN: Cannot grow (bad seasonal temperature). -->
   <CannotGrowBadSeasonTemperature>No puede crecer (mala temperatura).</CannotGrowBadSeasonTemperature>
   <!-- EN: Blighted -->
@@ -1335,7 +1335,7 @@
   <!-- EN: Must be placed under thick roof. -->
   <MustPlaceUnderThickRoof>Se debe colocar bajo un techo grueso.</MustPlaceUnderThickRoof>
   <!-- EN: Must be placed against a wall. -->
-  <MustPlaceOnWall>Se debe colocar en una pared</MustPlaceOnWall>
+  <MustPlaceOnWall>Se debe colocar en una pared.</MustPlaceOnWall>
   <!-- EN: Something is already placed on this wall. -->
   <SomethingPlacedOnThisWall>Ya hay algo colocado en esta pared.</SomethingPlacedOnThisWall>
   <!-- EN: This building can not support attachments. -->
@@ -1381,7 +1381,7 @@
   <!-- EN: Cannot launch. -->
   <ShipReportCannotLaunch>Despegue imposible.</ShipReportCannotLaunch>
   <!-- EN: Ready for launch. -->
-  <ShipReportCanLaunch>Listo para el despegue.</ShipReportCanLaunch>
+  <ShipReportCanLaunch>Lista para el despegue.</ShipReportCanLaunch>
   <!-- EN: Missing critical component -->
   <ShipReportMissingPart>Falta un componente crítico</ShipReportMissingPart>
   <!-- EN: requires -->
@@ -1733,7 +1733,7 @@
   <!-- EN: (existing bond) -->
   <BladelinkAlreadyBonded>(vínculo existente)</BladelinkAlreadyBonded>
   <!-- EN: A person can only bond with one persona weapon at a time.\n\nTo equip and bond with {WEAPON_labelShort}, {PAWN_nameDef}'s currently bonded weapon {BONDEDWEAPON_labelShort} must first be destroyed. -->
-  <BladelinkAlreadyBondedDialog>Una persona solo puede vincularse con la IA de un arma a la vez\n\nPara equipar y vincularse con {WEAPON_labelShort}, el arma {BONDEDWEAPON_labelShort} vinculada a {PAWN_nameDef} debe ser destruida primero.</BladelinkAlreadyBondedDialog>
+  <BladelinkAlreadyBondedDialog>Una persona solo puede vincularse con la IA de un arma a la vez.\n\nPara equipar y vincularse con {WEAPON_labelShort}, el arma {BONDEDWEAPON_labelShort} vinculada a {PAWN_nameDef} debe ser destruida primero.</BladelinkAlreadyBondedDialog>
   <!-- EN: {PAWN_nameDef} is already bonded to {BONDEDWEAPON_labelShort} -->
   <BladelinkAlreadyBondedMessage>{PAWN_nameDef} ya se encuentra vinculad{PAWN_gender ? o : a} a {BONDEDWEAPON_labelShort}</BladelinkAlreadyBondedMessage>
 
@@ -1803,7 +1803,7 @@
   <!-- EN: {0} has been canceled. -->
   <RitualCalledOff>{0} se ha cancelado.</RitualCalledOff>
   <!-- EN: {0} was not completed because of lack of attendance. -->
-  <RitualNobodyAttended>{0} no se completó por falta de asistencias.</RitualNobodyAttended>
+  <RitualNobodyAttended>{0} no se completó por falta de asistentes.</RitualNobodyAttended>
   <!-- EN: {0} has been completed. -->
   <RitualFinished>{0} se ha completado.</RitualFinished>
   <!-- EN: ends in {0} -->
@@ -1879,7 +1879,7 @@
   <!-- EN: Replace with -->
   <PreceptReplaceWith>Reemplazar con</PreceptReplaceWith>
   <!-- EN: Ritual seat of {IDEOS} -->
-  <RitualSeatOf>Asiento de ritual para {IDEOS}</RitualSeatOf>
+  <RitualSeatOf>Asiento ritual para {IDEOS}</RitualSeatOf>
   <!-- EN: Expected quality -->
   <ExpectedLordJobQuality>Calidad esperada</ExpectedLordJobQuality>
   <!-- EN: Starting quality -->
@@ -1891,7 +1891,7 @@
   <!-- EN: {PAWN_labelShort}'s expectations -->
   <RitualPredictedOutcomeDescPawnExpectations>Expectativas de {PAWN_labelShort}</RitualPredictedOutcomeDescPawnExpectations>
   <!-- EN: Loved one present -->
-  <RitualOutcomeLovedOnePresentLabel>Ser amado presente</RitualOutcomeLovedOnePresentLabel>
+  <RitualOutcomeLovedOnePresentLabel>Ser querido presente</RitualOutcomeLovedOnePresentLabel>
   <!-- EN: Any person that {PAWN_labelShort} considers their friend or more. -->
   <RitualOutcomeLovedOnePresentTip>Cualquier persona que {PAWN_labelShort} considere su amigo o más.</RitualOutcomeLovedOnePresentTip>
 
@@ -2011,7 +2011,7 @@
   <!-- EN: Was driven into a mental break after reading {0}. -->
   <BookMentalBreakMessage>Ha sufrido un colapso mental tras leer {0}.</BookMentalBreakMessage>
   <!-- EN: {0} done (complete in {1} hours) -->
-  <BookReadProgress>"{0}" completado (terminado en {1} horas)</BookReadProgress>
+  <BookReadProgress>{0} completado (terminado en {1} horas)</BookReadProgress>
   
   <!-- EN: learning speed -->
   <BookLearningModifier>velocidad de aprendizaje</BookLearningModifier>

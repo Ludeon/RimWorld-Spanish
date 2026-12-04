@@ -35,7 +35,7 @@
     <li>r_logentry(p=0.5)->[INITIATOR_definite] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} en [recipient_part0_definite] [deflected_result].</li>
     <li>r_logentry(p=0.3)->[INITIATOR_definite] [skillAdvMaybe] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} con [implement] [deflected_result].</li>
     <li>r_logentry(p=0.3)->[INITIATOR_definite] [skillAdvMaybe] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} [deflected_result].</li>
-    <li>r_logentry(p=0.1)->[INITIATOR_definite] [skillDescMelee], ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} en [recipient_part0_definite] [deflected_result].</li>
+    <li>r_logentry(p=0.1)->[INITIATOR_definite], [skillDescMelee], ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} en [recipient_part0_definite] [deflected_result].</li>
     <li>r_logentry(p=0.1)->[INITIATOR_definite] atacó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} para [damaged_inf][RECIPIENT_objective] con [implement] [deflected_result].</li>
     <li>r_logentry(p=0.1)->[INITIATOR_definite] [skillAdvMaybe] usó [implement] para [damaged_inf] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} [deflected_result].</li>
     <li>skillAdvMaybe-></li>
@@ -76,7 +76,7 @@
     <li>skillAdvMaybe->[skillAdv]</li>
     <li>result->pero [RECIPIENT_definite] saltó fuera del camino</li>
     <li>result->pero cayó en el engaño de la finta {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "}</li>
-    <li>result->pero el ataque fue claramente evadido</li>
+    <li>result->pero el ataque fue hábilmente esquivado</li>
   </Combat_Dodge.rulePack.rulesStrings>
   
   <!-- EN:
@@ -114,7 +114,7 @@
     <li>r_logentry(p=0.4,recipient_part_count==0)->[INITIATOR_definite] [skillAdv] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} con [implement].</li>
     <li>result(p=1,recipient_part_damaged_count==0)->[destroyed_present] [RECIPIENT_possessive] [destroyed_targets]</li>
     <li>result(p=1,recipient_part_destroyed_count==0)->[damaged_present] [RECIPIENT_possessive] [damaged_targets]</li>
-    <li>result(p=1)->[destroyed_present] con [RECIPIENT_possessive] [destroyed_targets] y [damaged_present] [RECIPIENT_possessive] [damaged_targets]</li>
+    <li>result(p=1)->[destroyed_present] [RECIPIENT_possessive] [destroyed_targets] y [damaged_present] [RECIPIENT_possessive] [damaged_targets]</li>
     <li>action(p=1.0)->[INITIATOR_definite] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "} con [implement]</li>
     <li>action(p=0.3)->[INITIATOR_definite] ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "}</li>
     <li>action(p=0.3)->[INITIATOR_definite], [skillDescMelee], ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "}</li>
@@ -158,7 +158,7 @@
     <li>failtype->se resbaló</li>
     <li>result(p=4)->pero falló</li>
     <li>result->pero solo le dio al aire</li>
-    <li>result->pero el balanceo se amplió</li>
+    <li>result->pero el golpe se desvió</li>
     <li>result->pero tropezó en el último segundo</li>
     <li>result(INITIATOR_flesh!=Mechanoid)->pero dudó en el último momento</li>
   </Combat_Miss.rulePack.rulesStrings>

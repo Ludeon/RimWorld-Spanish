@@ -23,7 +23,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_GameCondition_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription->[introduction], de nombre [joiner_nameFull], está pidiendo ayuda! [joiner_pronoun] se esconde de [hidingFrom]. Quiere huir y unirse a tu colonia en [map_definite].[joiner_relationInfo]\n\n[condDesc]\n\nPor miedo a ser descubiert{joiner_gender ? o : a}, [joiner_nameDef] afirma ser incapaz de contarte más sobre sí mism[joiner_o_a].</li>
+    <li>questDescription->[introduction], de nombre [joiner_nameFull], ¡está pidiendo ayuda! [joiner_pronoun] se esconde de [hidingFrom]. Quiere huir y unirse a tu colonia en [map_definite].[joiner_relationInfo]\n\n[condDesc]\n\nPor miedo a ser descubiert{joiner_gender ? o : a}, [joiner_nameDef] afirma ser incapaz de contarte más sobre sí mism[joiner_o_a].</li>
     <li>hidingFrom(gameCondition==ToxicFallout)->una manada de lobos hambrientos</li>
     <li>condDesc(gameCondition==ToxicFallout)->Sin embargo, [joiner_nameDef] solo puede matar a los lobos prendiendo fuego a un enorme vertedero de residuos tóxicos cercano. Como consecuencia de esto caerá una lluvia tóxica durante [gameConditionDuration_duration].</li>
     <li>hidingFrom(gameCondition==VolcanicWinter)->una pandilla de caníbales</li>
@@ -40,9 +40,9 @@
     <li>condDesc(gameCondition==PsychicDrone)->Si [joiner_pronoun] se une a tu asentamiento, la inteligencia artificial atacará [map_definite] con un zumbador psíquico de nivel [psychicDroneLevel] durante [gameConditionDuration_duration], reduciendo el humor de {replace: [psychicDroneGender]; "hombre"-"todos los hombres"; "mujer"-"todas las mujeres"}.</li>
     <li>hidingFrom(gameCondition==PsychicSuppression)->una inquietante inteligencia artificial a quien [joiner_pronoun] despertó de su letargo</li>
     <li>condDesc(gameCondition==PsychicSuppression)->Si [joiner_pronoun] se une a tu asentamiento, la inteligencia artificial golpeará [map_definite] con ondas de represión psíquica durante [gameConditionDuration_duration], reduciendo la consciencia de {replace: [psychicSuppressorGender]; "hombre"-"todos los hombres"; "mujer"-"todas las mujeres"}.</li>
-    <li>introduction(childCount==1,priority=1,joiner_gender==Female)->¡Una niña de [joiner_age] años</li>
-    <li>introduction(childCount==1,priority=1,joiner_gender!=Female)->¡Un niño de [joiner_age] años</li>
-    <li>introduction->¡[joiner_titleIndef] de [joiner_age] años</li>
+    <li>introduction(childCount==1,priority=1,joiner_gender==Female)->Una niña de [joiner_age] años</li>
+    <li>introduction(childCount==1,priority=1,joiner_gender!=Female)->Un niño de [joiner_age] años</li>
+    <li>introduction->[joiner_titleIndef] de [joiner_age] años</li>
   </ThreatReward_GameCondition_Joiner.questDescriptionRules.rulesStrings>
   <!-- EN:
     <li>questName->[joiner_nameDef]'s [gameCondition_label]</li>
@@ -94,7 +94,7 @@
     <li>introduction->A [joiner_age]-year-old [joiner_title]</li>
   -->
   <ThreatReward_Manhunters_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription(animalCount==1)->[introduction], de nombre [joiner_nameDef], te llama desde las cercanías. ¡Dice que (*Threat)[animalKind_indefinite] cazahombres(/Threat) está persiguiéndo[joiner_objective]!\n\nTe ruega por su seguridad y a cambio ofrece unirse a tu asentamiento en [map_definite].[joiner_relationInfo]\n\nSi aceptas, [animalKind_definite] cazahombres llegará en [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] está demasiado alterad{joiner_gender ? o : a} como para darte más información.</li>
+    <li>questDescription(animalCount==1)->[introduction], de nombre [joiner_nameDef], te llama desde las cercanías. ¡Dice que (*Threat)[animalKindDef_indefinite] cazahombres(/Threat) está persiguiéndo[joiner_objective]!\n\nTe ruega por su seguridad y a cambio ofrece unirse a tu asentamiento en [map_definite].[joiner_relationInfo]\n\nSi aceptas, [animalKindDef_definite] cazahombres llegará en [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] está demasiado alterad{joiner_gender ? o : a} como para darte más información.</li>
     <li>manhunterArrivalLetterEnd(animalCount==1)->[animalKindDef_definite] está persiguiendo a [joiner_nameDef].</li>
     <li>questDescription(animalCount>=2)->[introduction], de nombre [joiner_nameDef], te llama desde las cercanías. ¡Dice que (*Threat)una manada de [animalCount] [animalKind_labelPlural] cazahombres(/Threat) está cazándo[joiner_objective]!\n\nTe ruega por su vida y te pide que le des seguridad y a cambio ofrece unirse a tu asentamiento en [map_definite].[joiner_relationInfo]\n\nSi aceptas a [joiner_nameDef], la manada de [animalKind_labelPlural] cazahombres llegará en [manhuntersDelayTicks_duration].\n\n[joiner_nameDef] está demasiado alterad{joiner_gender ? o : a} como para darte más información.</li>
     <li>manhunterArrivalLetterEnd(animalCount>=2)->La manada de [animalKind_labelPlural] está persiguiendo a [joiner_nameDef].</li>
@@ -111,10 +111,10 @@
     <li>questName(animalCount>=2)->the [animalKind_labelPlural] and [joiner_nameDef]</li>
   -->
   <ThreatReward_Manhunters_Joiner.questNameRules.rulesStrings>
-    <li>questName(animalCount==1)->[animalKind_definite] de [joiner_nameDef]</li>
-    <li>questName(animalCount==1)->[joiner_nameDef] y [animalKind_indefinite]</li>
-    <li>questName(animalCount==1)->[animalKind_definite] y [joiner_nameDef]</li>
-    <li>questName(animalCount==1)->[animalKind_indefinite] y [joiner_nameDef]</li>
+    <li>questName(animalCount==1)->[animalKindDef_definite] de [joiner_nameDef]</li>
+    <li>questName(animalCount==1)->[joiner_nameDef] y [animalKindDef_indefinite]</li>
+    <li>questName(animalCount==1)->[animalKindDef_definite] y [joiner_nameDef]</li>
+    <li>questName(animalCount==1)->[animalKindDef_indefinite] y [joiner_nameDef]</li>
     <li>questName(animalCount>=2)->[joiner_nameDef] y la manada de [animalKind_labelPlural]</li>
     <li>questName(animalCount>=2)->[joiner_nameDef] y el grupo de [animalKind_labelPlural]</li>
     <li>questName(animalCount>=2)->Una manada de [animalKind_labelPlural] y [joiner_nameDef]</li>
@@ -154,19 +154,19 @@
   <!-- EN: {BASELABEL} chasing [joiner_nameDef] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelChasingRaid.slateRef>{BASELABEL} persiguiendo a [joiner_nameDef]</ThreatReward_MysteryThreat_Joiner.LetterLabelChasingRaid.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_pronoun] was supposed to marry the child of [enemyFaction_leader_nameFull], leader of [enemyFaction_name]. [joiner_pronoun] became drunk before the ceremony and vomited on the altar - a flagrant insult towards [enemyFaction_leader_nameDef]'s whole family.\n    \n[enemyFaction_leader_nameDef] swore to seek revenge on [joiner_nameDef] and all those associated with [joiner_objective], and sent [enemyFaction_pawnsPlural] to carry out the task.\n    \n{BASETEXT} -->
-  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>[joiner_nameDef] admitió que estaba huyendo.\n    \n[joiner_pronoun] debería casarse con [joiner_especial] de [enemyFaction_leader_nameFull], líder de la facción [enemyFaction_name]. [joiner_pronoun] se emborrachó justo antes de la ceremonia y vomitó en el altar, un insulto flagrante hacia toda la familia de [enemyFaction_leader_nameDef].\n    \n[enemyFaction_leader_nameDef] juró buscar venganza contra [joiner_nameDef] y todos aquellos asociados con [joiner_pronoun], y envió a los [enemyFaction_pawnsPlural] a encargarse de esta tarea.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>
+  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>[joiner_nameDef] ha admitido de qué estaba huyendo.\n    \n[joiner_pronoun] debía casarse con [joiner_especial] de [enemyFaction_leader_nameFull], líder de la facción [enemyFaction_name]. [joiner_pronoun] se emborrachó justo antes de la ceremonia y vomitó en el altar, un insulto flagrante hacia toda la familia de [enemyFaction_leader_nameDef].\n    \n[enemyFaction_leader_nameDef] juró buscar venganza contra [joiner_nameDef] y todos aquellos asociados con [joiner_pronoun], y envió a los [enemyFaction_pawnsPlural] a encargarse de esta tarea.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingRaid.slateRef>
   <!-- EN: {BASELABEL}: Chasing [joiner_nameDef] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelChasingInfestation.slateRef>{BASELABEL}: Persiguiendo a [joiner_nameDef]</ThreatReward_MysteryThreat_Joiner.LetterLabelChasingInfestation.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_nameDef], greedy for the pleasures and money insect jelly can bring, intended to destroy a massive insect hive using poison. [joiner_pronoun] failed, but was doused in insect threat pheromones. Insects have been hunting [joiner_objective] ever since. Now they've launched their final attack.\n    \n{BASETEXT} -->
-  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingInfestation.slateRef>[joiner_nameDef] admitió que estaba huyendo.\n    \n[joiner_nameDef], codicios[joiner_o_a] de los placeres y el dinero que la jalea de insecto puede traer, intentó destruir una colmena de insectoides gigantes usando veneno. Sin embargo, falló y quedó cubiert[joiner_o_a] de feromonas de insectoide. Desde entonces, los insectoides han estado persiguiéndo[joiner_objective] y acaban de lanzar su golpe final.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingInfestation.slateRef>
+  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingInfestation.slateRef>[joiner_nameDef] ha admitido de qué estaba huyendo.\n    \n[joiner_nameDef], codicios[joiner_o_a] de los placeres y el dinero que la jalea de insecto puede traer, intentó destruir una colmena de insectoides gigantes usando veneno. Sin embargo, falló y quedó cubiert[joiner_o_a] de feromonas de insectoide. Desde entonces, los insectoides han estado persiguiéndo[joiner_objective] y acaban de lanzar su golpe final.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingInfestation.slateRef>
   <!-- EN: Site appeared to harass [joiner_nameDef]: [site_label] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelSiteAppeared.slateRef>Un campamento ha aparecido para acosar a [joiner_nameDef]: [site_label]</ThreatReward_MysteryThreat_Joiner.LetterLabelSiteAppeared.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_nameDef] was traveling when [joiner_pronoun] happened upon [enemyFaction_leader_nameFull], leader of [enemyFaction_name], sick on the side of the road. [joiner_nameDef] insulted [enemyFaction_leader_nameDef] by comparing [enemyFaction_leader_objective] to a [Animal].\n    \nNow [enemyFaction_leader_nameDef]'s [enemyFaction_pawnsPlural] are activating a site nearby to harass you.\n    \n[allSitePartsDescriptions] -->
-  <ThreatReward_MysteryThreat_Joiner.LetterTextSiteAppeared.slateRef>[joiner_nameDef] admitió que estaba huyendo.\n    \n[joiner_nameDef] estaba viajando cuando se topó con [enemyFaction_leader_nameFull], líder de la facción [enemyFaction_name], en mal estado junto al camino. [joiner_pronoun] insultó a [enemyFaction_leader_nameDef] al comparar[enemyFaction_leader_objective] con un [Animal]\n    \nAhora los [enemyFaction_pawnsPlural] de [enemyFaction_leader_nameDef] están activando un sitio cercano para acosarte.\n    \n[allSitePartsDescriptions]</ThreatReward_MysteryThreat_Joiner.LetterTextSiteAppeared.slateRef>
+  <ThreatReward_MysteryThreat_Joiner.LetterTextSiteAppeared.slateRef>[joiner_nameDef] ha admitido de qué estaba huyendo.\n    \n[joiner_nameDef] estaba viajando cuando se topó con [enemyFaction_leader_nameFull], líder de la facción [enemyFaction_name], en mal estado junto al camino. [joiner_pronoun] insultó a [enemyFaction_leader_nameDef] al comparar[enemyFaction_leader_objective] con un [Animal].\n    \nAhora los [enemyFaction_pawnsPlural] de [enemyFaction_leader_nameDef] están activando un sitio cercano para acosarte.\n    \n[allSitePartsDescriptions]</ThreatReward_MysteryThreat_Joiner.LetterTextSiteAppeared.slateRef>
   <!-- EN: {BASELABEL}: Chasing [joiner_nameDef] -->
   <ThreatReward_MysteryThreat_Joiner.LetterLabelChasingManhunter.slateRef>{BASELABEL}: Persiguiendo a [joiner_nameDef]</ThreatReward_MysteryThreat_Joiner.LetterLabelChasingManhunter.slateRef>
   <!-- EN: [joiner_nameDef] has admitted what [joiner_pronoun] was fleeing from.\n    \n[joiner_nameDef] was traveling when [joiner_pronoun] came upon a lost group of [animalKind_labelPlural]. [joiner_pronoun], in a bad mood, goaded the [animalKind_labelPlural]. Unexpectedly, they attacked [joiner_objective]. And they have followed [joiner_objective] a long distance.\n    \n{BASETEXT} -->
-  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingManhunter.slateRef>[joiner_nameDef] admitió que estaba huyendo.\n    \n[joiner_nameDef] estaba viajando cuando se encontró con una manada perdida de [animalKind_labelPlural]. Como estaba de mal humor, provocó a la manada. Inesperadamente, los animales atacaron a [joiner_nameDef] y llevan persiguiéndo[joiner_objective] desde muy lejos.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingManhunter.slateRef>
+  <ThreatReward_MysteryThreat_Joiner.LetterTextChasingManhunter.slateRef>[joiner_nameDef] ha admitido de qué estaba huyendo.\n    \n[joiner_nameDef] estaba viajando cuando se encontró con una manada perdida de [animalKind_labelPlural]. Como estaba de mal humor, provocó a la manada. Inesperadamente, los animales atacaron a [joiner_nameDef] y llevan persiguiéndo[joiner_objective] desde muy lejos.\n    \n{BASETEXT}</ThreatReward_MysteryThreat_Joiner.LetterTextChasingManhunter.slateRef>
   
   <!-- EN:
     <li>questDescription->[introduction] named [joiner_nameDef] is calling from nearby. [joiner_pronoun] admits [joiner_pronoun] profaned a peace ritual between [raid1/enemyFaction_name] and [raid2/enemyFaction_name]. Now they are both chasing [joiner_objective]!\n\n[joiner_pronoun] begs for safety and offers to join you at [map_definite].[joiner_relationInfo]\n\nIf you accept [joiner_nameDef], both [raid1/enemyFaction_name] and [raid2/enemyFaction_name] will raid you in [raidDelayTicks_duration].\n\n[joiner_nameDef] is too frantic to offer more information.</li>
@@ -190,7 +190,7 @@
   <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
   <ThreatReward_RaidMultiFaction_Joiner.LetterLabelChasingRaid1.value.slateRef>{BASELABEL}: persiguiendo a [../joiner_nameDef]</ThreatReward_RaidMultiFaction_Joiner.LetterLabelChasingRaid1.value.slateRef>
   <!-- EN: {BASETEXT}\n                  \nThe [enemyFaction_pawnsPlural] are coming for [../joiner_nameFull]. -->
-  <ThreatReward_RaidMultiFaction_Joiner.LetterTextChasingRaid1.value.slateRef>{BASETEXT}\n                  \nLos [enemyFaction_pawnsPlural] están llegando a por [../joiner_nameFull].</ThreatReward_RaidMultiFaction_Joiner.LetterTextChasingRaid1.value.slateRef>
+  <ThreatReward_RaidMultiFaction_Joiner.LetterTextChasingRaid1.value.slateRef>{BASETEXT}\n                  \nLos [enemyFaction_pawnsPlural] vienen a por [../joiner_nameFull].</ThreatReward_RaidMultiFaction_Joiner.LetterTextChasingRaid1.value.slateRef>
   <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
   <ThreatReward_RaidMultiFaction_Joiner.LetterLabelChasingRaid2.value.slateRef>{BASELABEL} persiguiendo a [../joiner_nameDef]</ThreatReward_RaidMultiFaction_Joiner.LetterLabelChasingRaid2.value.slateRef>
   <!-- EN: {BASETEXT}\n                        \nThe [enemyFaction_pawnsPlural] are coming for [../joiner_nameFull]. -->
@@ -210,7 +210,7 @@
     <li>joinersEnemies->[joiner_possessive] enemies</li>
   -->
   <ThreatReward_SiteThreat_Joiner.questDescriptionRules.rulesStrings>
-    <li>questDescription->[introduction], de nombre [joiner_nameFull] te llama desde las cercanías. Se está ocultando de [threat]. [joiner_pronoun] quiere dejar su escondite y unirse a ti en [map_definite].[joiner_relationInfo]\n\nSi [joiner_objective] aceptas, [joinersEnemies] establecerán un campamento cercano para acosarte. [site/allSitePartsDescriptions]\n\nLa amenaza permanecerá hasta que vayas a destruirla.</li>
+    <li>questDescription->[introduction], de nombre [joiner_nameFull], te llama desde las cercanías. Se está ocultando de [threat]. [joiner_pronoun] quiere dejar su escondite y unirse a ti en [map_definite].[joiner_relationInfo]\n\nSi [joiner_objective] aceptas, [joinersEnemies] establecerán un campamento cercano para acosarte. [site/allSitePartsDescriptions]\n\nLa amenaza permanecerá hasta que vayas a destruirla.</li>
     <li>threat(priority=1,site/Outpost_exists==True)->[site/enemyFaction_pawnsPlural] de [site/enemyFaction_name]</li>
     <li>threat(priority=1,site/MechCluster_exists==True)->mecanoides</li>
     <li>threat(priority=1,site/SleepingMechanoids_exists==True)->mecanoides</li>
@@ -234,6 +234,6 @@
     <li>questName->[site/site_indefinite] y [joiner_nameDef]</li>
   </ThreatReward_SiteThreat_Joiner.questNameRules.rulesStrings>
   <!-- EN: Since you accepted [../joiner_nameDef], [../threat] have set up a nearby site to harass you.\n                    \n[allSitePartsDescriptions] -->
-  <ThreatReward_SiteThreat_Joiner.LetterTextSiteAppeared.value.slateRef>Como aceptaste [../joiner_nameDef], [../threat] establecieron un campamento cercano para acosarte.\n                    \n[allSitePartsDescriptions]</ThreatReward_SiteThreat_Joiner.LetterTextSiteAppeared.value.slateRef>
+  <ThreatReward_SiteThreat_Joiner.LetterTextSiteAppeared.value.slateRef>Como aceptaste a [../joiner_nameDef], [../threat] establecieron un campamento cercano para acosarte.\n                    \n[allSitePartsDescriptions]</ThreatReward_SiteThreat_Joiner.LetterTextSiteAppeared.value.slateRef>
   
 </LanguageData>

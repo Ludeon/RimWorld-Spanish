@@ -140,7 +140,7 @@
   <!-- EN: wake now -->
   <Wake>despertar ahora</Wake>
   <!-- EN: Wake up from deathrest.\n\n{PAWN_nameDef} has been in deathrest for {DURATION}. -->
-  <WakeDesc>Despierta del mortisueño.\n\nEl mortisueño de {PAWN_nameDef} duró {DURATION}.</WakeDesc>
+  <WakeDesc>Despierta del mortisueño.\n\n{PAWN_nameDef} lleva {DURATION} en mortisueño.</WakeDesc>
   <!-- EN: {PAWN_nameDef} needs to deathrest for at least {TOTAL}. Waking {PAWN_objective} early will make {PAWN_objective} ill, and {PAWN_pronoun} will not benefit from any deathrest buildings. -->
   <WakeExtraDesc_Exhaustion>{PAWN_nameDef} necesita mortisueño durante al menos {TOTAL}. Si se le despierta antes, enfermará y no se beneficiará de ningún módulo de mortisueño.</WakeExtraDesc_Exhaustion>
   <!-- EN: {PAWN_nameDef} can now wake safely. -->
@@ -178,7 +178,7 @@
   <!-- EN: This determines whether {PAWN_nameDef} will automatically ingest hemogen packs when {PAWN_possessive} hemogen is below {MIN}.\n\nAutomatic ingestion is currently {ONOFF}. -->
   <AutoTakeHemogenDesc>Determina si {PAWN_nameDef} ingerirá automáticamente packs de hemógeno cuando su hemógeno esté por debajo de {MIN}.\n\nLa ingestión automática está actualmente {ONOFF}.</AutoTakeHemogenDesc>
   <!-- EN: Consume hemogen below -->
-  <ConsumeHemogenBelow>Consumir hemógeno a continuación</ConsumeHemogenBelow>
+  <ConsumeHemogenBelow>Consumir hemógeno por debajo de</ConsumeHemogenBelow>
   <!-- EN: Never consume hemogen. -->
   <NeverConsumeHemogen>Nunca consumir hemógeno.</NeverConsumeHemogen>
   <!-- EN: Will kill -->
@@ -230,9 +230,9 @@
   <!-- EN: Can't use this bed. -->
   <CantUseThisBed>No puede usar esta cama.</CantUseThisBed>
   <!-- EN: Not in labor. -->
-  <NotInLabor>no está en trabajo de parto.</NotInLabor>
+  <NotInLabor>no está de parto.</NotInLabor>
   <!-- EN: labor -->
-  <Labor>parto</Labor>
+  <Labor>de parto</Labor>
   <!-- EN: dilation -->
   <LaborDilation>dilatación</LaborDilation>
   <!-- EN: normal -->
@@ -244,7 +244,7 @@
   <!-- EN: pregnancy chance -->
   <PregnancyChance>probabilidad de embarazo</PregnancyChance>
   <!-- EN: Pregnancy approach -->
-  <PregnancyApproach>iniciativa de embarazo</PregnancyApproach>
+  <PregnancyApproach>Iniciativa de embarazo</PregnancyApproach>
   <!-- EN: Click to change pregnancy approach. -->
   <ClickToChangePregnancyApproach>Clic para cambiar iniciativa de embarazo.</ClickToChangePregnancyApproach>
   <!-- EN: Pregnancy is not possible -->
@@ -537,9 +537,9 @@
   <!-- EN: Smokepop recharged in {0} -->
   <AbilityMechSmokepopRecharging>Bomba de humo recargada en {0}</AbilityMechSmokepopRecharging>
   <!-- EN: Firefoam pop charged -->
-  <AbilityMechFirefoampopCharged>bomba de espuma cortafuego cargada</AbilityMechFirefoampopCharged>
+  <AbilityMechFirefoampopCharged>Bomba de espuma cortafuego cargada</AbilityMechFirefoampopCharged>
   <!-- EN: Firefoam pop recharged in {0} -->
-  <AbilityMechFirefoampopRecharging>bomba de espuma cortafuego recargada en {0}</AbilityMechFirefoampopRecharging>
+  <AbilityMechFirefoampopRecharging>Bomba de espuma cortafuego recargada en {0}</AbilityMechFirefoampopRecharging>
 
   <!-- EN: Polluted {0} -->
   <PollutedTerrain>{0} contaminado</PollutedTerrain>
@@ -668,7 +668,7 @@
   <!-- EN: Nearby pollution -->
   <TilePollutionNearby>Contaminación cercana</TilePollutionNearby>
   <!-- EN: The sum of pollution levels of all tiles within a {0} tile radius. As the distance from this tile increases, the pollution contribution decreases:\n\n{1}\n\nThe higher the nearby pollution the greater the chance of acidic smog occurring. -->
-  <NearbyPollutionTip>La suma del nivel de contaminación de todas las casillas en un radio de {0} celdas. A medida que aumenta la distancia respecto a esta casilla, disminuye la contribución de contaminación:\n\n{1}\n\nCuanto mayor sea la contaminación cercana, mayor será la probabilidad de que se produzca una niebla ácida.</NearbyPollutionTip>
+  <NearbyPollutionTip>La suma del nivel de contaminación de todas las casillas en un radio de {0} casillas. A medida que aumenta la distancia respecto a esta casilla, disminuye la contribución de contaminación:\n\n{1}\n\nCuanto mayor sea la contaminación cercana, mayor será la probabilidad de que se produzca una niebla ácida.</NearbyPollutionTip>
   <!-- EN: This tile will have acidic smog every {0} days on average. -->
   <NoxiousHazeInterval>Esta casilla tendrá niebla ácida cada {0} días en promedio.</NoxiousHazeInterval>
   <!-- EN: This tile will never have acidic smog. -->
@@ -744,7 +744,7 @@
   <!-- EN: Implanting the {0} in {1} was unsuccessful. -->
   <ImplantFailedMessage>No se pudo implantar el {0} en {1}.</ImplantFailedMessage>
   <!-- EN: Cancel embryo insertion -->
-  <ImplantEmbryoCancel>Cancelar la inserción del embrión.</ImplantEmbryoCancel>
+  <ImplantEmbryoCancel>Cancelar la inserción del embrión</ImplantEmbryoCancel>
   <!-- EN: The {0} was ejected from a growth vat and destroyed. -->
   <EmbryoEjectedFromGrowthVat>{0} fue expulsado de una incubadora y destruido.</EmbryoEjectedFromGrowthVat>
   <!-- EN: The {0} was destroyed in a growth vat due to biostarvation. -->

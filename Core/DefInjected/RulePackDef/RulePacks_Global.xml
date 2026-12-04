@@ -172,8 +172,6 @@
     <!--Nombre para los tribales-->
     <li>TribalFirstName->Words/Foreign/TribalsFirstName</li>
     <li>TribalLastName->Words/Foreign/TribalsLastName</li>
-    <!--Nombre para las tribus en mayúscula:-->
-    <li>WordTribal_Cap->Words/Foreign/Tribal_Cap</li>
     <li>WordTribal_Name->Words/Foreign/Tribal_Names</li>
     <li>WordTribal_NameCap->Words/Foreign/Tribal_NamesCap</li>
     <!--Nombre de vegetales:-->
@@ -334,7 +332,7 @@
     <li>helpersSent(helpersCount==1,helpers0_gender==Female)->enviada</li>
     <li>helpersSent(helpersCount>=2)->enviados</li>
     <li>helpersArrived(helpersCount==1)->ha llegado</li>
-    <li>helpersArrived(helpersCount>=2)->llegaron</li>
+    <li>helpersArrived(helpersCount>=2)->han llegado</li>
     <li>helpersLeaving(helpersCount==1)->se está yendo</li>
     <li>helpersLeaving(helpersCount>=2)->se están yendo</li>
     <li>helpersTheCap(helpersCount==1,helpers0_gender!=Female)->El</li>
@@ -507,6 +505,22 @@
     <li>Quantity_adjphrase->cientos de</li>
     <li>Quantity_adjphrase->mil</li>
     <li>Quantity_adjphrase->miles de</li>
+    <li>Quantity_adjphraseFem->dos</li>
+    <li>Quantity_adjphraseFem->tres</li>
+    <li>Quantity_adjphraseFem->cuatro</li>
+    <li>Quantity_adjphraseFem->cinco</li>
+    <li>Quantity_adjphraseFem->seis</li>
+    <li>Quantity_adjphraseFem->siete</li>
+    <li>Quantity_adjphraseFem->ocho</li>
+    <li>Quantity_adjphraseFem->nueve</li>
+    <li>Quantity_adjphraseFem->diez</li>
+    <li>Quantity_adjphraseFem->varias</li>
+    <li>Quantity_adjphraseFem->un grupo de</li>
+    <li>Quantity_adjphraseFem->un enorme grupo de</li>
+    <li>Quantity_adjphraseFem->docenas de</li>
+    <li>Quantity_adjphraseFem->cientos de</li>
+    <li>Quantity_adjphraseFem->mil</li>
+    <li>Quantity_adjphraseFem->miles de</li>
     <li>Shape->triángulo</li>
     <li>Shape->cuadrado</li>
     <li>Shape->rectángulo</li>
@@ -534,12 +548,12 @@
     <li>PersonFamilyAal->a la [PersonFamily_Fem]</li>
     <li>PersonFamilyDef->del [PersonFamily]</li>
     <li>PersonFamilyDef->de la [PersonFamily_Fem]</li>
-    <li>PersonalCharacteristic(p=0.15)->genitales</li>
+    <li>PersonalCharacteristic_MasPl->genitales</li>
     <li>PersonalCharacteristic(p=0.15)->vello púbico</li>
     <li>PersonalCharacteristic(p=0.15)->vello corporal</li>
     <li>PersonalCharacteristic(p=0.15)->hábito de aseo</li>
-    <li>PersonalCharacteristic(p=0.15)->propósito sexual</li>
-    <li>PersonalCharacteristic(p=0.15)->preferencias sexuales</li>
+    <li>PersonalCharacteristic(p=0.15)->desempeño sexual</li>
+    <li>PersonalCharacteristic_FemPl->preferencias sexuales</li>
     <li>PersonalCharacteristic_Fem(p=0.15)->experiencia sexual</li>
     <li>PersonalCharacteristicDef->el [PersonalCharacteristic]</li>
     <li>PersonalCharacteristicDef->la [PersonalCharacteristic_Fem]</li>
@@ -646,7 +660,7 @@
     <li>TalkTopicLight->[WeaponAnyPl]</li>
     <li>TalkTopicLight->usar [WeaponAnyPl]</li>
     <li>TalkTopicLight->practicar con [WeaponAnyPl]</li>
-    <li>TalkTopicLight->[TerrainFeatureAny]s</li>
+    <li>TalkTopicLight->[TerrainFeaturePlAny]</li>
     <li>TalkTopicLight->[NaturalObject]s</li>
     <li>TalkTopicLight->[TreeTypeAny]s</li>
     <li>TalkTopicLight->[PersonJob_Plural]</li>

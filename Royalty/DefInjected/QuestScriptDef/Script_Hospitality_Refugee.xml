@@ -423,7 +423,7 @@
     <li>lodgersLabelSingularOrPlural(lodgerCount==1)->[lodgersLabel]</li>
     <li>lodgersLabelSingularOrPlural(lodgerCount>=2)->[lodgersLabelPlural]</li>
     <li>betrayalOfferRewardLetterLabel->Recompensa por traición: [factionOpponent_nameDef]</li>
-    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef] te prometió una recompensa si matabas a [asker_nameDef][otherMembers]. [factionOpponent_pronoun] ha escuchado noticias de que esto se ha hecho y te está enviando lo siguiente a través de una cápsula de escape (valor total [betrayalRewardMarketValue_money]):\n\n[betrayalRewards].\n\n[questOver]</li>
+    <li>betrayalOfferRewardLetterText->[factionOpponent_nameDef] te prometió una recompensa si matabas a [asker_nameDef][otherMembers]. [factionOpponent_pronoun] ha escuchado noticias de que esto se ha hecho y te está enviando lo siguiente mediante cápsulas de desembarco (valor total [betrayalRewardMarketValue_money]):\n\n[betrayalRewards].\n\n[questOver]</li>
     <li>betrayalOfferFailedBecauseRecruitedLetterLabel->Recompensa por traición retirada</li>
     <li>betrayalOfferFailedBecauseRecruitedLetterText->[factionOpponent_nameDef] se ha enterado de que todos los miembros supervivientes de la facción [faction_name] ¡se han unido a tu facción! [factionOpponent_nameDef] quería que todos los miembros de la facción [faction_name] murieran y, por tanto, se ha retractado de su oferta.</li>
     <li>betrayalOfferFailedLetterLabel->Recompensa por traición retractada</li>
@@ -466,7 +466,7 @@
     <li>otherLodgers(lodgerCount==2,lodgers0_gender!=Male)->y otra [lodgersLabel]</li>
     <li>otherLodgers(lodgerCount>=3)->y varios [lodgersLabelPlural]</li>
     <li>otherMembers(lodgerCount==1)-></li>
-    <li>otherMembers(lodgerCount>=2)-> Y todos los demás miembros de la facción [faction_name]</li>
+    <li>otherMembers(lodgerCount>=2)-> y a todos los demás miembros de la facción [faction_name]</li>
     <li>areIs(lodgerCount==1)->está</li>
     <li>areIs(lodgerCount>=2)->están</li>
   </RefugeeBetrayal.questDescriptionRules.rulesStrings>
@@ -483,7 +483,7 @@
   -->
   <RefugeeDelayedReward.questContentRules.rulesStrings>
     <li>rewardLetterLabel->Recompensa por la hospitalidad</li>
-    <li>rewardLetterText->[rewardGiver_nameDef] ha contactado contigo. [rewardDelayTicks_duration] atrás, tú [rewardGiver_objective] ayudaste en circunstancias desesperadas.\n\nDesde entonces, [rewardGiver_pronoun] ha vuelto a ponerse en pie, y ahora quiere recompensarte adecuadamente por tu ayuda. [rewardGiver_pronoun] te está enviando lo siguiente mediante unas cápsulas de transportes:\n\n[listOfRewards]</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] ha contactado contigo. [rewardDelayTicks_duration] atrás, tú [rewardGiver_objective] ayudaste en circunstancias desesperadas.\n\nDesde entonces, [rewardGiver_pronoun] ha vuelto a ponerse en pie, y ahora quiere recompensarte adecuadamente por tu ayuda. [rewardGiver_pronoun] te está enviando lo siguiente mediante cápsulas de desembarco:\n\n[listOfRewards]</li>
   </RefugeeDelayedReward.questContentRules.rulesStrings>
   <!-- EN:
     <li>questDescription->a delayed reward for refugee quest</li>

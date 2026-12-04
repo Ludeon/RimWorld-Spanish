@@ -46,7 +46,7 @@
     <li>tamed->fingió desatención hacia</li>
     <li>tamed->tarareó suavemente una canción a</li>
     <li>tamed->cantó una vieja canción de cuna a</li>
-    <li>tamed->tocó con firmeza y suavidad</li>
+    <li>tamed->tocó con firmeza y suavidad a</li>
     <li>tamed->mostró una actitud relajada hacia</li>
     <li>tamed->se sentó pacientemente cerca de</li>
     <li>tamed->susurró una historia sobre [TalkTopicAny] a</li>
@@ -157,21 +157,21 @@
     <li>r_logentry->[INITIATOR_nameDef] gave [RECIPIENT_nameDef] a first command.</li>
   -->
   <TameAttempt.logRulesInitiator.rulesStrings>
-    <li>r_logentry->[INITIATOR_nameDef] intentó domar a [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] intentó controlar a [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] intentó ponerle un collar a [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] demandó obediencia de [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] llamó a [RECIPIENT_nameDef] a acercarse.</li>
+    <li>r_logentry->[INITIATOR_nameDef] intentó domar {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] intentó controlar {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] intentó ponerle un collar {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] demandó obediencia {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] llamó {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} a acercarse.</li>
     <li>r_logentry->[INITIATOR_nameDef] intentó hacer que [RECIPIENT_nameDef] se sentara.</li>
-    <li>r_logentry->[INITIATOR_nameDef] agarró a [RECIPIENT_nameDef] y vociferó una orden.</li>
-    <li>r_logentry->[INITIATOR_nameDef] intentó retener a [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] gritó una orden a [RECIPIENT_nameDef].</li>
-    <li>r_logentry->[INITIATOR_nameDef] abofeteó a [RECIPIENT_nameDef] para mostrar superioridad.</li>
-    <li>r_logentry->[INITIATOR_nameDef] dirigió a [RECIPIENT_nameDef] hacia la colonia.</li>
-    <li>r_logentry->[INITIATOR_nameDef] llamó a [RECIPIENT_nameDef] a regresar a la colonia.</li>
-    <li>r_logentry->[INITIATOR_nameDef] tocó una parte vulnerable de [RECIPIENT_nameDef], y demandó obediencia.</li>
-    <li>r_logentry->[INITIATOR_nameDef] apuntó hacia el suelo y demandó a [RECIPIENT_nameDef] que fuera.</li>
-    <li>r_logentry->[INITIATOR_nameDef] dio una primera orden a [RECIPIENT_nameDef].</li>
+    <li>r_logentry->[INITIATOR_nameDef] agarró {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y vociferó una orden.</li>
+    <li>r_logentry->[INITIATOR_nameDef] intentó retener {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] gritó una orden {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry->[INITIATOR_nameDef] abofeteó {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} para mostrar superioridad.</li>
+    <li>r_logentry->[INITIATOR_nameDef] dirigió {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} hacia la colonia.</li>
+    <li>r_logentry->[INITIATOR_nameDef] llamó {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} a regresar a la colonia.</li>
+    <li>r_logentry->[INITIATOR_nameDef] tocó una parte vulnerable {replace: de [RECIPIENT_nameDef]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}, y demandó obediencia.</li>
+    <li>r_logentry->[INITIATOR_nameDef] apuntó hacia el suelo y demandó {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} que fuera.</li>
+    <li>r_logentry->[INITIATOR_nameDef] dio una primera orden {replace: a [RECIPIENT_nameDef]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
   </TameAttempt.logRulesInitiator.rulesStrings>
   
   <!-- EN: train attempt -->
@@ -195,8 +195,8 @@
     <li>trained->[tried] disciplinar a</li>
     <li>trained->[tried] instruir a</li>
     <li>trained->[tried] enseñar una nueva habilidad a</li>
-    <li>trained->demostrar un truco a</li>
-    <li>trained->enseñar algo a</li>
+    <li>trained->demostró un truco a</li>
+    <li>trained->enseñó algo a</li>
     <li>tried->intentó</li>
     <li>tried->trató de</li>
   </TrainAttempt.logRulesInitiator.rulesStrings>

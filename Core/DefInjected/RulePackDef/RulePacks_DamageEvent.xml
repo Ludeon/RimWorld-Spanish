@@ -80,10 +80,10 @@
     <li>r_logentry(p=0.1)->[damage_source] [RECIPIENT_nameDef].</li>
   -->
   <DamageEvent_Include.rulePack.rulesStrings>
-    <li>r_logentry->[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets].</li>
-    <li>r_logentry->[damage_source] [RECIPIENT_nameDef], [destroyed_present] [RECIPIENT_possessive] [destroyed_targets] y [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(recipient_part_destroyed_count==0)->[damage_source] [RECIPIENT_nameDef], [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
-    <li>r_logentry(p=0.1)->[damage_source] [RECIPIENT_nameDef].</li>
+    <li>r_logentry->{replace: [damage_source] [RECIPIENT_nameDef]; " a &lt;color=#D09B61FF>el "-" &lt;color=#D09B61FF>al "; " a el "-" al "}, [destroyed_present] [RECIPIENT_possessive] [destroyed_targets].</li>
+    <li>r_logentry->{replace: [damage_source] [RECIPIENT_nameDef]; " a &lt;color=#D09B61FF>el "-" &lt;color=#D09B61FF>al "; " a el "-" al "}, [destroyed_present] [RECIPIENT_possessive] [destroyed_targets] y [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+    <li>r_logentry(recipient_part_destroyed_count==0)->{replace: [damage_source] [RECIPIENT_nameDef]; " a &lt;color=#D09B61FF>el "-" &lt;color=#D09B61FF>al "; " a el "-" al "}, [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
+    <li>r_logentry(p=0.1)->{replace: [damage_source] [RECIPIENT_nameDef]; " a &lt;color=#D09B61FF>el "-" &lt;color=#D09B61FF>al "; " a el "-" al "}.</li>
   </DamageEvent_Include.rulePack.rulesStrings>
   
   <!-- EN:

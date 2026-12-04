@@ -169,15 +169,15 @@
     <li>r_logentry(recipient_part_destroyed_count==1)->[destroyed_targetsDef1] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} fue [destroyed_pastSingular] en [destroyed_suffix] por [projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
     <li>r_logentry(recipient_part_destroyed_count>=2)->[destroyed_targetsDef2] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} fueron [destroyed_pastPlural] en [destroyed_suffix] por [projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
     <li>r_logentry(recipient_part_destroyed_count==0)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} ha [damaged_past] [damaged_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] [ORIGINALTARGET_definite] y ha [damaged_past] [damaged_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
-    <li>r_logentry(recipient_part_destroyed_count==0,p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] [ORIGINALTARGET_definite], [damaged_present] [damaged_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y ha [damaged_past] [damaged_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
+    <li>r_logentry(recipient_part_destroyed_count==0,p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}, [damaged_present] [damaged_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
     <li>r_logentry(recipient_part_destroyed_count==0,recipient_part_damaged_count==1)->[damaged_targetsDef1] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} fue [damaged_pastSingular] por [projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}.</li>
     <li>r_logentry(p=3)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} ha [destroyed_past] [destroyed_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} y [damaged_past] [RECIPIENT_possessive] [damaged_targets].</li>
     <li>r_logentry(p=6)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}, [destroyed_present] [destroyed_targetsDef] {replace: de [RECIPIENT_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}, [damaged_present] [RECIPIENT_possessive] [damaged_targets].</li>
     <li>r_logentry(p=0.2)->[INITIATOR_definite] le dio {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} con [projectile].</li>
     <li>r_logentry(p=0.2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} alcanzó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
-    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] [ORIGINALTARGET_definite] y alcanzó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} con [projectile].</li>
-    <li>r_logentry(p=0.4)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] [ORIGINALTARGET_definite] y alcanzó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
+    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y alcanzó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} con [projectile].</li>
+    <li>r_logentry(p=0.4)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y alcanzó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
     <li>r_logentry(p=0.2)->[INITIATOR_definite] golpeó {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} con [projectile] que tenía como destino {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
     <li>WEAPON_projectile_label(p=0.05)->disparo</li>
     <li>WEAPON_projectile_label(p=0.05)->proyectil</li>
@@ -292,13 +292,13 @@
   -->
   <Combat_RangedDeflect.rulePack.rulesStrings>
     <li>r_logentry->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} ha [damaged_past] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} [damaged_targetsDef][deflected_result].</li>
-    <li>r_logentry(p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] [ORIGINALTARGET_definite] y ha [damaged_past] [damaged_target_possessive_opt][RECIPIENT_definite][deflected_result].</li>
-    <li>r_logentry->[damaged_target_possessive_opt] fue [damaged_past] por [projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}[deflected_result].</li>
-    <li>r_logentry(p=0.2)->[INITIATOR_definite] golpeó a [damaged_target_possessive_opt] con [projectile][deflected_result].</li>
-    <li>r_logentry(p=0.2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} golpeó a [damaged_target_possessive_opt][deflected_result].</li>
-    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y golpeó a [damaged_target_possessive_opt] con [projectile][deflected_result].</li>
-    <li>r_logentry(p=0.4)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y golpeó a [damaged_target_possessive_opt][deflected_result].</li>
-    <li>r_logentry(p=0.2)->[INITIATOR_definite] golpeó a [damaged_target_possessive_opt] con [projectile] que iba destinado {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}[deflected_result].</li>
+    <li>r_logentry(p=2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y ha [damaged_past] [damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} ha [damaged_past] [damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_definite] golpeó [damaged_target_possessive_opt] con [projectile][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} golpeó [damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.4)->[INITIATOR_definite] [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y golpeó [damaged_target_possessive_opt] con [projectile][deflected_result].</li>
+    <li>r_logentry(p=0.4)->[projectile] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed] {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "} y golpeó [damaged_target_possessive_opt][deflected_result].</li>
+    <li>r_logentry(p=0.2)->[INITIATOR_definite] golpeó [damaged_target_possessive_opt] con [projectile] que iba destinado {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}[deflected_result].</li>
     <li>WEAPON_projectile_label(p=0.05)->disparo</li>
     <li>WEAPON_projectile_label(p=0.05)->proyectil</li>
     <li>WEAPON_projectile_label(p=0.05)->tiro</li>
@@ -316,7 +316,7 @@
     <li>scraped_past->rebotó</li>
     <li>scraped_present->rebotando</li>
     <li>missed->ha fallado</li>
-    <li>missed->fallando por poco</li>
+    <li>missed->ha fallado por poco</li>
   </Combat_RangedDeflect.rulePack.rulesStrings>
   
   <!-- EN:
@@ -354,8 +354,8 @@
     <li>r_logentry->[INITIATOR_definite] [shot] [INITIATOR_possessive] [WEAPON_label] contra [RECIPIENT_indefinite].</li>
     <li>r_logentry->[INITIATOR_definite] [shotat] {replace: a [RECIPIENT_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
     <li>r_logentry->[INITIATOR_definite] [shotatC] [RECIPIENT_indefinite].</li>
-    <li>r_logentry(p=0.5)->[INITIATOR_definite] [shot_an] contra [RECIPIENT_definite] con una [burst] de [projectile].</li>
-    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] [shot_a] [projectile_indefinite].</li>
+    <li>r_logentry(p=0.5)->[INITIATOR_definite] [shot_an] contra [RECIPIENT_definite] con una [burst] de disparos.</li>
+    <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] [shot_a] [WEAPON_projectile_indefinite].</li>
     <li>r_logentry(RECIPIENT_missing==True)->[INITIATOR_definite] [shot] [INITIATOR_possessive] [WEAPON_label].</li>
     <li>shot_an(p=2)->[verb_shot]</li>
     <li>shot_an->[skillAdv] [verb_shot]</li>
@@ -370,7 +370,7 @@
     <li>shotat(p=0.2)->[skillAdv] le disparó</li>
     <li>shotat->disparó [aburst]</li>
     <li>shotat->disparó [aburst] [skillAdv]</li>
-    <li>shotat(p=0.5)->apuntó y disparo [aburst]</li>
+    <li>shotat(p=0.5)->apuntó y disparó [aburst]</li>
     <li>shotat(p=0.5)->[skillAdv] apuntó y disparó [aburst]</li>
     <li>shotatC(p=0.3)->abrió fuego contra</li>
     <li>shotatC(p=0.3)->disparó contra</li>
@@ -485,7 +485,7 @@
   -->
   <Combat_RangedMiss.rulePack.rulesStrings>
     <li>r_logentry->[projectileD] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missed].</li>
-    <li>r_logentry->[INITIATOR_definite] falló [RECIPIENT_nameAl].</li>
+    <li>r_logentry->[INITIATOR_definite] falló {replace: a [ORIGINALTARGET_definite]; "a &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>al "; "a el "-"al "}.</li>
     <li>r_logentry->[ORIGINALTARGET_definite] [avoidance], haciendo que [projectileD] {replace: de [INITIATOR_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "} [missing].</li>
     <li>missed(p=4)->falló</li>
     <li>missed(p=2)->falló por un pequeño margen</li>
@@ -494,7 +494,7 @@
     <li>missed->voló alto en el aire</li>
     <li>missed->voló a los cielos</li>
     <li>missed->se enterró en el suelo</li>
-    <li>missed->se precipitó al suelo y se perdió</li>
+    <li>missed->rebotó en el suelo y se perdió</li>
     <li>missed->cavó un hoyo en el suelo</li>
     <li>missed(p=0.2)->pasó a menos de unos milímetros {replace: de [ORIGINALTARGET_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}</li>
     <li>missed->pasó a menos de unos centímetros {replace: de [ORIGINALTARGET_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}</li>
@@ -507,7 +507,7 @@
     <li>missing->volara a los aires</li>
     <li>missing->volara al cielo</li>
     <li>missing->se enterrara en el suelo</li>
-    <li>missing->se precipitara al suelo y se perdiera</li>
+    <li>missing->rebotara en el suelo y se perdiera</li>
     <li>missing->cavara un hoyo en el suelo</li>
     <li>missing(p=0.2)->pasara a milímetros {replace: de [ORIGINALTARGET_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}</li>
     <li>missing->pasara a centímetros {replace: de [ORIGINALTARGET_definite]; "de &lt;color=#D09B61FF>el "-"&lt;color=#D09B61FF>del "; "de el "-"del "}</li>
